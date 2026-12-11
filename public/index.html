@@ -1,0 +1,7 @@
+<h1>Car Rental</h1><p>Calculate your rental cost in KZT.</p>{{errors}}<form method="post" action="/calculate">
+<label>Daily rate (KZT)<input name="dailyRate" type="number" min="0.01" max="100000000" step="any" required value="{{dailyRate}}"></label>
+<label>Start date<input name="startDate" type="date" required value="{{startDate}}"></label>
+<label>End date<input name="endDate" type="date" required value="{{endDate}}"></label>
+<label>Driver age<input name="driverAge" type="number" min="18" max="100" required value="{{driverAge}}"></label>
+<label>Insurance<select name="insurance"><option value="basic" {{basic}}>Basic (0%)</option><option value="full" {{full}}>Full (+25%)</option></select></label>
+<button>Calculate</button></form><p><a href="/history">History</a> · <a href="/about">About</a></p>
