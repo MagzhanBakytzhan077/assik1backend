@@ -1,0 +1,10 @@
+const test=require('node:test');const assert=require('node:assert/strict');const calculate=require('../lib/calculator');
+const base={dailyRate:10000,startDate:'2026-12-07',endDate:'2026-12-08',insurance:'basic',driverAge:23};
+test('weekday rental',()=>assert.equal(calculate(base).total,10000));
+test('weekend and full insurance',()=>assert.equal(calculate({...base,startDate:'2026-12-12',endDate:'2026-12-14',insurance:'full'}).total,27500));
+test('age 22',()=>assert.equal(calculate({...base,driverAge:22}).total,13000));
+test('age 23',()=>assert.equal(calculate(base).fees.youngDriver,0));
+test('return date excluded',()=>assert.equal(calculate({...base,startDate:'2026-12-11',endDate:'2026-12-12'}).weekendDays,0));
+test('deposit',()=>assert.equal(calculate(base).deposit,3000));
+test('young category',()=>assert.equal(calculate({...base,driverAge:18}).category,'Young driver'));
+test('standard category',()=>assert.equal(calculate(base).category,'Standard driver'));
