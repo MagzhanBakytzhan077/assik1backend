@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": "2e6bbc1c-5dcd-4752-ac2e-664908a9cd05",
+    "student": {
+      "name": "Bakytzhan Magzhan",
+      "id": "1"
+    },
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-14",
+      "insurance": "full",
+      "driverAge": 21
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 2,
+      "subtotal": 30000,
+      "fees": {
+        "weekend": 2000,
+        "insurance": 8000,
+        "youngDriver": 9000
+      },
+      "deposit": 14700,
+      "total": 49000,
+      "category": "Young driver"
+    },
+    "createdAt": "2026-12-10T22:12:26.259Z"
+  }
+]
